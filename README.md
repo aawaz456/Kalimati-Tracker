@@ -9,7 +9,6 @@ Kathmandu, combined with historical data from 2013 onwards.
 - Nepali to English cleaning
 - Combined CSV file and SQLite database
 - Daily automation with GitHub Actions
-- Tomato price graph
 
 ## Built with
 Python, requests, pandas, lxml, SQLite, matplotlib, GitHub Actions
