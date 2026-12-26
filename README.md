@@ -59,3 +59,10 @@ Fetch missing dates from 29 September 2023 to yesterday:
 python backfill.py
 ```
 Dates already saved are skipped. Fetching many dates takes a long time.
+
+### Open the dashboard
+```bash
+python combine.py
+streamlit run app.py
+```
+View prices on any date, graph several vegetables over time and compare two dates.
