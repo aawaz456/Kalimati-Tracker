@@ -52,10 +52,6 @@ python combine.py
 ```
 This creates `kalimati_prices.csv` and `kalimati.db`.
 
-### 6. Show the price graph
-```bash
-python explore.py
-```
 
 ## Historical data collection
 Fetch missing dates from 29 September 2023 to yesterday:
