@@ -11,7 +11,7 @@ Kathmandu, combined with historical data from 2013 onwards.
 - Daily automation with GitHub Actions
 
 ## Built with
-Python, requests, pandas, lxml, SQLite, matplotlib, GitHub Actions
+Python, requests, pandas, lxml, SQLite, GitHub Actions
 
 ## Getting started
 
@@ -38,7 +38,7 @@ On Windows:
 
 ### 3. Install dependencies
 ```bash
-pip install -r requirements.txt matplotlib
+pip install -r requirements.txt
 ```
 
 ### 4. Scrape current prices
