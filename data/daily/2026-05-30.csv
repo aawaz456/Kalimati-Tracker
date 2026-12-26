@@ -1,0 +1,85 @@
+﻿date,commodity,unit,min_price,max_price,avg_price
+2026-05-30,Tomato Big(Nepali),KG,50.0,60.0,55.0
+2026-05-30,Tomato Big(Indian),KG,60.0,70.0,65.0
+2026-05-30,Tomato Small(Local),KG,17.0,22.0,19.5
+2026-05-30,Tomato Small(Tunnel),KG,26.0,35.0,30.5
+2026-05-30,Potato Red,KG,30.0,32.0,31.0
+2026-05-30,Potato Red(Round),KG,26.0,28.0,27.0
+2026-05-30,Onion Dry (Indian),KG,42.0,44.0,43.0
+2026-05-30,Carrot(Local),KG,70.0,80.0,75.0
+2026-05-30,Cabbage(Local),KG,30.0,40.0,35.0
+2026-05-30,Cauli Local,KG,60.0,80.0,70.0
+2026-05-30,Raddish White(Hybrid),KG,15.0,20.0,17.5
+2026-05-30,Brinjal Long,KG,50.0,60.0,55.0
+2026-05-30,Brinjal Round,KG,50.0,60.0,55.0
+2026-05-30,Cow pea(Long),KG,70.0,80.0,75.0
+2026-05-30,Cowpea(Short),KG,70.0,80.0,75.0
+2026-05-30,Green Peas,KG,80.0,100.0,90.0
+2026-05-30,French Bean(Local),KG,70.0,80.0,75.0
+2026-05-30,French Bean(Hybrid),KG,50.0,60.0,55.0
+2026-05-30,French Bean(Rajma),KG,80.0,100.0,90.0
+2026-05-30,भटमासकोशा,KG,120.0,150.0,135.0
+2026-05-30,Bitter Gourd,KG,35.0,50.0,42.5
+2026-05-30,Bottle Gourd,KG,50.0,70.0,60.0
+2026-05-30,परवर(लोकल),KG,60.0,70.0,65.0
+2026-05-30,Smooth Gourd,KG,35.0,45.0,40.0
+2026-05-30,Pumpkin,KG,50.0,60.0,55.0
+2026-05-30,Squash(Long),KG,45.0,55.0,50.0
+2026-05-30,Squash(Round),KG,30.0,40.0,35.0
+2026-05-30,Okara,KG,50.0,60.0,55.0
+2026-05-30,Sweet Potato,KG,70.0,80.0,75.0
+2026-05-30,Arum,KG,30.0,40.0,35.0
+2026-05-30,Christophine,KG,80.0,90.0,85.0
+2026-05-30,Brd Leaf Mustard,KG,70.0,80.0,75.0
+2026-05-30,Spinach Leaf,KG,90.0,100.0,95.0
+2026-05-30,Cress Leaf,KG,90.0,100.0,95.0
+2026-05-30,Fenugreek Leaf,KG,90.0,100.0,95.0
+2026-05-30,Onion Green,KG,100.0,120.0,110.0
+2026-05-30,Mushroom(Kanya),KG,280.0,300.0,290.0
+2026-05-30,Mushroom(Button),KG,400.0,500.0,450.0
+2026-05-30,Mushroom(King),KG,300.0,320.0,310.0
+2026-05-30,Mushroom(Shiitake),KG,800.0,1000.0,900.0
+2026-05-30,कुरीलो,KG,300.0,350.0,325.0
+2026-05-30,न्यूरो,KG,70.0,80.0,75.0
+2026-05-30,Sugarbeet,KG,50.0,60.0,55.0
+2026-05-30,Drumstick,KG,100.0,120.0,110.0
+2026-05-30,Red Cabbbage,KG,40.0,50.0,45.0
+2026-05-30,Lettuce,KG,90.0,100.0,95.0
+2026-05-30,Celery,KG,120.0,130.0,125.0
+2026-05-30,Parseley,KG,200.0,220.0,210.0
+2026-05-30,Fennel Leaf,KG,90.0,100.0,95.0
+2026-05-30,Mint,KG,140.0,150.0,145.0
+2026-05-30,Maize,KG,40.0,50.0,45.0
+2026-05-30,Tamarind,KG,170.0,180.0,175.0
+2026-05-30,Bamboo Shoot,KG,130.0,140.0,135.0
+2026-05-30,Tofu,KG,140.0,160.0,150.0
+2026-05-30,Gundruk,KG,250.0,350.0,300.0
+2026-05-30,Apple(Fuji),KG,280.0,300.0,290.0
+2026-05-30,Banana(Nepali),Dozen,160.0,200.0,180.0
+2026-05-30,Banana(Malbhog),Dozen,200.0,220.0,210.0
+2026-05-30,Lime,KG,200.0,220.0,210.0
+2026-05-30,Pomegranate,KG,400.0,450.0,425.0
+2026-05-30,Water Melon(Green),KG,30.0,40.0,35.0
+2026-05-30,Pineapple,Piece,190.0,200.0,195.0
+2026-05-30,Cucumber(Local),KG,50.0,60.0,55.0
+2026-05-30,Cucumber(Hybrid),KG,10.0,20.0,15.0
+2026-05-30,Cucumber(Local Cross),KG,45.0,55.0,50.0
+2026-05-30,Jack Fruit,KG,50.0,60.0,55.0
+2026-05-30,Papaya(Nepali),KG,80.0,90.0,85.0
+2026-05-30,Papaya(Indian),KG,90.0,100.0,95.0
+2026-05-30,Litchi(Local),KG,200.0,250.0,225.0
+2026-05-30,Litchi(Indian),KG,250.0,300.0,275.0
+2026-05-30,Ginger,KG,110.0,140.0,125.0
+2026-05-30,Chilli Dry,KG,450.0,550.0,500.0
+2026-05-30,Chilli Green,KG,50.0,60.0,55.0
+2026-05-30,Chilli Green(Bullet),KG,50.0,60.0,55.0
+2026-05-30,Chilli Green(Machhe),KG,40.0,50.0,45.0
+2026-05-30,Capsicum,KG,45.0,55.0,50.0
+2026-05-30,Garlic Green,KG,180.0,200.0,190.0
+2026-05-30,Coriander Green,KG,70.0,100.0,85.0
+2026-05-30,Garlic Dry Chinese,KG,170.0,180.0,175.0
+2026-05-30,Garlic Dry Nepali,KG,110.0,130.0,120.0
+2026-05-30,Clive Dry,KG,140.0,160.0,150.0
+2026-05-30,Fish Fresh(Rahu),KG,320.0,340.0,330.0
+2026-05-30,Fish Fresh(Bachuwa),KG,280.0,300.0,290.0
+2026-05-30,Fish Fresh(Chhadi),KG,250.0,260.0,255.0

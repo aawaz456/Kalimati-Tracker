@@ -1,0 +1,138 @@
+﻿site_name,commodity
+गोलभेडा ठूलो(नेपाली),Tomato Big(Nepali)
+गोलभेडा ठूलो(भारतीय),Tomato Big(Indian)
+गोलभेडा सानो(लोकल),Tomato Small(Local)
+गोलभेडा सानो(टनेल),Tomato Small(Tunnel)
+गोलभेडा सानो(तराई),Tomato Small(Terai)
+आलु रातो(लाम्चो),Potato Red
+रातो आलु(गोलो),Potato Red(Round)
+आलु रातो(भारतीय),Potato Red(Indian)
+आलु सेतो,Potato White
+प्याज सुकेको (भारतीय),Onion Dry (Indian)
+गाजर(लोकल),Carrot(Local)
+गाजर(तराई),Carrot(Terai)
+बन्दा(लोकल),Cabbage(Local)
+काउली स्थानिय,Cauli Local
+स्थानीय काउली(ज्यापु),Cauli Local(Jyapu)
+काउली तराई,Cauli Terai
+मूला रातो,Raddish Red
+सेतो मूला(हाइब्रीड),Raddish White(Hybrid)
+भन्टा लाम्चो,Brinjal Long
+भन्टा डल्लो,Brinjal Round
+बोडी(तने),Cow pea(Long)
+मकै बोडी,Cowpea(Short)
+मटरकोशा,Green Peas
+घिउ सिमी(लोकल),French Bean(Local)
+घिउ सिमी(हाइब्रीड),French Bean(Hybrid)
+घिउ सिमी(राजमा),French Bean(Rajma)
+टाटे सिमी,Sword Bean
+तितो करेला,Bitter Gourd
+लौका,Bottle Gourd
+परवर(तराई),Pointed Gourd(Terai)
+घिरौला,Smooth Gourd
+फर्सी पाकेको,Pumpkin
+फर्सी हरियो(लाम्चो),Squash(Long)
+हरियो फर्सी(डल्लो),Squash(Round)
+भिण्डी,Okara
+सखरखण्ड,Sweet Potato
+बरेला,Barela
+पिंडालू,Arum
+स्कूस,Christophine
+रायो साग,Brd Leaf Mustard
+पालूगो साग,Spinach Leaf
+चमसूरको साग,Cress Leaf
+तोरीको साग,Mustard Leaf
+मेथीको साग,Fenugreek Leaf
+प्याज हरियो,Onion Green
+बकूला,Bakula
+तरुल,Yam
+च्याउ(कन्य),Mushroom(Kanya)
+च्याउ(डल्ले),Mushroom(Button)
+राजा च्याउ,Mushroom(King)
+सिताके च्याउ,Mushroom(Shiitake)
+ब्रोकाउली,Brocauli
+चुकुन्दर,Sugarbeet
+सजिवन,Drumstick
+रातो बन्दा,Red Cabbbage
+जिरीको साग,Lettuce
+सेलरी,Celery
+पार्सले,Parseley
+सौफको साग,Fennel Leaf
+पुदीना,Mint
+गान्टे मूला,Turnip
+इमली,Tamarind
+तामा,Bamboo Shoot
+तोफु,Tofu
+गुन्दुक,Gundruk
+रुख टमाटर,Tree Tomato
+स्याउ(फूजी),Apple(Fuji)
+स्याउ(जुम्ला),Apple(Jumla)
+स्याउ(मुस्ताङ्ग),Apple(Mustang)
+केरा(नेपाली),Banana(Nepali)
+केरा(मालभोग),Banana(Malbhog)
+कागती,Lime
+अनार,Pomegranate
+अंगुर(हरियो),Grapes(Green)
+अंगुर(कालो),Grapes(Black)
+सुन्तला(नेपाली),Orange(Nepali)
+सुन्तला(भारतीय),Orange(Indian)
+तरबुजा(हरियो),Water Melon(Green)
+मौसम,Sweet Lime
+जुनार,Sweet Orange
+भुई कटहर,Pineapple
+काक्रो(लोकल),Cucumber(Local)
+काक्रो(हाइब्रीड),Cucumber(Hybrid)
+काक्रो(लोकलक्रस),Cucumber(Local Cross)
+निबुवा,Lemon
+नासपाती(चाइनिज),Pear(Chinese)
+मेवा(नेपाली),Papaya(Nepali)
+मेवा(भारतीय),Papaya(Indian)
+अम्बा,Guava
+लप्सी,Mombin
+स्ट्रबेरी भुईऐसेलु,Strawberry
+किवि,Kiwi
+शरीफा,Sarifa
+आभोकाडो,Avocado
+अमला,Amla
+नरिवल(काँचो),Coconut(Raw)
+नरिवल(हरियो),Coconut(Green)
+ड्रागन फ्रुट(नेपाली),Dragon Fruit(Nepali)
+अदुवा,Ginger
+खु्र्सानी सुकेको,Chilli Dry
+खुर्सानी हरियो(लाम्चो),Chilli Green
+खुर्सानी हरियो(बुलेट),Chilli Green(Bullet)
+खुर्सानी हरियो(माछे),Chilli Green(Machhe)
+भेडे खु्र्सानी,Capsicum
+लसुन हरियो,Garlic Green
+हरियो धनिया,Coriander Green
+लसुन सुकेको चाइनिज,Garlic Dry Chinese
+लसुन सुकेको नेपाली,Garlic Dry Nepali
+छ्यापी सुकेको,Clive Dry
+छ्यापी हरियो,Clive Green
+माछा सुकेको,Fish Dry
+ताजा माछा(रहु),Fish Fresh(Rahu)
+ताजा माछा(बचुवा),Fish Fresh(Bachuwa)
+ताजा माछा(छडी),Fish Fresh(Chhadi)
+आँप(कलकत्ते),Mango(Calcutte)
+आँप(चोसा),Mango(Chousa)
+आँप(दसहरी),Mango(Dushari)
+आँप(मालदह),Mango(Maldah)
+उखु,Sugarcane
+किनु,Kinnow
+केरा(भारतीय),Banana(Indian)
+केरा(हरियो),Banana(Green)
+कोइरालो,Bauhania flower
+खरबुजा,Musk Melon
+ग्याठ कोबी,Knolkhol
+चाक्सी,Chaksi
+झिगूनी,Sponge Gourd
+तरबुजा(पाटे),Water Melon(Dotted)
+बन्दा(तराई),Cabbage(Terai)
+बन्दा(नरिवल),Cabbage
+मकै(हरियो),Maize
+हरियो मकै,Maize
+रुख कटहर,Jack Fruit
+लीच्ची(भारतीय),Litchi(Indian)
+लीच्ची(लोकल),Litchi(Local)
+सलगम,Turnip A
+सुकेको प्याज (चाइनिज),Onion Dry (Chinese)
